@@ -5,7 +5,7 @@ publishDate: "2026-11-28"
 tags:
   ["fiction", "thriller", "psychological-thriller", "romance", "colleen-hoover"]
 weight: 1
-rating: 3.5
+rating: 2.5
 cover: ../../assets/book-covers/verity.jpg
 ---
 
@@ -26,6 +26,8 @@ Honestly, this might be one of the better Colleen Hoover books out there. I thou
 
 Fair warning, though: it is very explicit, much more than it needs to be. A lot of the explicit content doesn't add much to the plot, but if that's something you enjoy, you might like the book more than I did. My full gripes, and my favourite part, are in the Spoiler Zone.
 
+**✏️ Edit (28 November 2026):** After today's book club discussion, I've decided to drop my rating to 2.5 stars. Plot goes down to 2.5 and characters to 2. The reasoning is in an edit at the end of the Spoiler Zone.
+
 ---
 
 ## ⚠️ Spoiler Zone
@@ -43,6 +45,27 @@ Now, my biggest issue. If Verity was already well enough to move, which she clea
 I will say this, though: I loved the ending. I have rarely come across a better one. It was absolutely perfect, and I love that it's left open-ended. We still don't know who the real Verity was. Was the final letter the lie, or was the manuscript? Even on a second read, I couldn't find any breadcrumbs that settle it one way or the other, especially because we only really see events through the manuscript, with no account from Jeremy to reconcile it against. But I'd like to think that since Jeremy was married to her for so long and chose to believe the manuscript, maybe some deeper part of him already had an inkling. I have a special someone in my life now too, and a letter, even one they wrote themselves, wouldn't be enough to convince me they're a megalomaniacal sociopath. At the very least, I'd give them the chance to come clean. Jeremy's rage makes me think he knew something more about Verity, and the manuscript was just the tipping point. Still, it's left unanswered, and I love it.
 
 And finally, the explicit content. There's so much of it, and none of it is necessary for the plot. The bite marks on the bed, the limousine story, the sheer number of times Verity and Jeremy's sex life is described, and in that much detail: none of it was needed. It also makes this book impossible to recommend to teenagers, which is a shame, because otherwise it would have been a great pick for new teenage readers getting into dark psychological thrillers. I'm neutral on it, not a huge fan, but I would have appreciated it more if it had some relevance, and I couldn't find any.
+
+**✏️ Edit (28 November 2026):** After discussing it with my book club friends and dissecting the ending every which way possible, I no longer think the ending makes sense, and I now rate this book quite poorly.
+
+We started by asking which version of the story actually makes sense: the letter or the manuscript. It was unanimously agreed that the manuscript version seems more plausible. If the letter is true, why didn't Jeremy finish the deed after Verity survived the accident? In that version of events, he was clearly okay with killing her and making it look like a suicide. So why wouldn't he poison her, or give her some medication that causes brain-dead symptoms? It doesn't make sense from Jeremy's point of view to try to kill her and then hire nurses to take care of her, when as her spouse he could have just pulled the plug, and nobody would have questioned his decision. Why would he risk inviting more people into his home without making sure Verity would never wake up again? There are plenty of ways to do that, even if he doesn't want to kill her outright. Like I said, he could poison her enough that her brain is gone anyway. So the letter doesn't make sense to us, because if it were true, it would open up obvious plot holes.
+
+But if the letter isn't true, and Verity really did try to take her own life, and she is as manipulative as the manuscript says, then why doesn't she try to kill herself again? And more importantly, what's the point of the letter? If she caused the car crash herself, how could a letter blaming Jeremy for the crash convince him of anything, when he knows he didn't do it?
+
+So we reached a point where no set of actions by the characters would let the book progress the way it does. Both open-ended endings are dead ends. If she drove herself into the tree, the letter makes no sense. If she didn't, then Jeremy did, and his actions make no sense. That in itself is an irreconcilable, huge plot hole. On top of that, Verity is shown roaming all over the house, to the point where Lowen gets suspicious and sees her, which makes even less sense. She's fooled the doctors, fooled the nurse, fooled Jeremy, but she can't seem to stay still when Lowen is around? All of this together led us to the conclusion that there is no plausible sequence of events that produces the facts the book presents to us. It's just sloppy writing hiding behind an open-ended ending. There were also so many threads that didn't contribute in any way, shape or form. Lowen's sleepwalking, for example, plays no role in the book.
+
+We also discussed whether Jeremy's reaction was understandable if Verity really had killed her child and was as manipulative as the manuscript makes her out to be. Almost everybody understood and sympathised with Jeremy. When asked what they would do in his situation, people gave answers ranging from calling the cops, to divorcing her, to doing exactly what Jeremy did. I honestly don't know what I would do if I found out my partner had lied to me this much and betrayed me that deeply. I think at that point I would consider my life just over, with nothing to look forward to or back on, so maybe a murder-suicide, straight up, with a confession. But with a kid in the picture, things get a lot trickier.
+
+We then went through the exercise of trying to fix the book, to see what it would take to make it hold together. We came up with some ideas. They aren't fully checked for correctness, but they do start down the path to a logically consistent book:
+
+1. **Verity never wakes up after the car crash.** Her waking up is just stupid, and it's impossible to explain why she doesn't simply leave or use any of the many, many options at her disposal.
+2. **Swap Lowen's sleepwalking for hallucinations under stress.** That explains Lowen seeing Verity move around.
+3. **Replace the letter with an epilogue to the manuscript.** The letter is idiotic. Instead, Verity writes an epilogue right after the manuscript, saying essentially what the letter says: the manuscript is a work of fiction, she doesn't want Jeremy to read it, and even if he does, she doesn't expect him to believe it. That epilogue gets lost and is found much later, the way Lowen finds the letter.
+
+That way, everything plays out exactly as it does now, but you get two possible endings that both hold up logically:
+
+1. **The manuscript was true.** Verity drove herself into the tree, and Jeremy and Lowen killed a genuinely horrible person.
+2. **The manuscript was fiction.** Jeremy had already read it and staged Verity's accident. When Lowen shows him the manuscript, he murders Verity because he has no other option: he can't admit he'd read it before. The epilogue is true, so they murdered an innocent person, and Jeremy is the bad guy.
 
 </div>
 </details>
@@ -65,7 +88,7 @@ And finally, the explicit content. There's so much of it, and none of it is nece
 <table class="rating-table">
 <tr>
 <td><strong>📊 Plot</strong></td>
-<td><span class="star-rating"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star half">★</span><span class="star empty">☆</span></span></td>
+<td><span class="star-rating"><span class="star">★</span><span class="star">★</span><span class="star half">★</span><span class="star empty">☆</span><span class="star empty">☆</span></span></td>
 </tr>
 <tr>
 <td><strong>⚡ Pacing</strong></td>
@@ -73,7 +96,7 @@ And finally, the explicit content. There's so much of it, and none of it is nece
 </tr>
 <tr>
 <td><strong>👥 Characters</strong></td>
-<td><span class="star-rating"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star half">★</span><span class="star empty">☆</span></span></td>
+<td><span class="star-rating"><span class="star">★</span><span class="star">★</span><span class="star empty">☆</span><span class="star empty">☆</span><span class="star empty">☆</span></span></td>
 </tr>
 <tr>
 <td><strong>✍️ Writing Style</strong></td>
@@ -81,7 +104,7 @@ And finally, the explicit content. There's so much of it, and none of it is nece
 </tr>
 <tr>
 <td><strong>🎯 Overall</strong></td>
-<td><span class="star-rating"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star half">★</span><span class="star empty">☆</span></span></td>
+<td><span class="star-rating"><span class="star">★</span><span class="star">★</span><span class="star half">★</span><span class="star empty">☆</span><span class="star empty">☆</span></span></td>
 </tr>
 </table>
 
